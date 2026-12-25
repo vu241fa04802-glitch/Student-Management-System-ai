@@ -1,0 +1,201 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    display: flex;
+    background: #f1f5f9;
+}
+
+/* Sidebar */
+
+.sidebar {
+    width: 230px;
+    height: 100vh;
+    background: #1e293b;
+    color: white;
+    padding: 20px;
+    position: fixed;
+}
+
+.sidebar h2 {
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+.sidebar button {
+    width: 100%;
+    padding: 13px;
+    margin: 8px 0;
+    background: transparent;
+    color: white;
+    border: none;
+    text-align: left;
+    cursor: pointer;
+    border-radius: 5px;
+    font-size: 15px;
+}
+
+.sidebar button:hover {
+    background: #3b82f6;
+}
+
+/* Main Content */
+
+.main {
+    margin-left: 230px;
+    padding: 30px;
+    width: calc(100% - 230px);
+}
+
+.page {
+    display: none;
+}
+
+.page.active {
+    display: block;
+}
+
+h1 {
+    margin-bottom: 20px;
+    color: #1e293b;
+}
+
+/* Dashboard Cards */
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    margin-top: 25px;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.card h3 {
+    color: #64748b;
+    margin-bottom: 15px;
+}
+
+.card h2 {
+    color: #2563eb;
+    font-size: 30px;
+}
+
+/* Forms */
+
+form {
+    background: white;
+    padding: 20px;
+    margin: 20px 0;
+    border-radius: 10px;
+}
+
+input, select {
+    padding: 12px;
+    margin: 8px 5px;
+    border: 1px solid #cbd5e1;
+    border-radius: 5px;
+}
+
+form button {
+    padding: 12px 20px;
+    background: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+form button:hover {
+    background: #1d4ed8;
+}
+
+/* Search */
+
+#search {
+    width: 100%;
+    margin-bottom: 20px;
+}
+
+/* Tables */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    margin-top: 20px;
+}
+
+th, td {
+    padding: 13px;
+    border: 1px solid #ddd;
+    text-align: left;
+}
+
+th {
+    background: #2563eb;
+    color: white;
+}
+
+tr:hover {
+    background: #f8fafc;
+}
+
+/* Action Buttons */
+
+.action-btn {
+    padding: 7px 10px;
+    margin: 2px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    color: white;
+}
+
+.edit-btn {
+    background: #16a34a;
+}
+
+.delete-btn {
+    background: #dc2626;
+}
+
+/* Login page */
+.login-container { min-height: 100vh; width: 100%; display: flex; justify-content: center; align-items: center; background: linear-gradient(135deg, #1e293b, #2563eb); position: fixed; inset: 0; z-index: 1000; }
+.login-box { width: min(380px, 92vw); padding: 38px 32px; background: #fff; border-radius: 15px; text-align: center; box-shadow: 0 10px 30px rgba(0,0,0,.22); }
+.login-box h1 { color: #2563eb; margin-bottom: 12px; }
+.login-box h2 { color: #1e293b; margin-bottom: 8px; }
+.login-box p { color: #64748b; margin: 10px 0; }
+.login-box form { padding: 0; margin: 18px 0 8px; }
+.login-box input { width: 100%; margin: 9px 0; }
+.login-box button { width: 100%; margin-top: 12px; padding: 13px; background: #2563eb; color: white; border: 0; border-radius: 6px; cursor: pointer; }
+.login-box button:hover { background: #1d4ed8; }
+.login-box #loginError { color: #dc2626; }
+.login-box small { color: #64748b; }
+
+/* AI insights panel */
+.ai-panel { background: white; padding: 22px; margin-top: 20px; border-radius: 10px; box-shadow: 0 2px 8px rgba(0,0,0,.08); }
+.ai-panel label { display: block; color: #334155; font-weight: bold; margin-bottom: 8px; }
+.ai-panel select { min-width: 220px; }
+.ai-panel button { padding: 12px 18px; background: #2563eb; color: white; border: 0; border-radius: 5px; cursor: pointer; }
+.ai-panel button:hover { background: #1d4ed8; }
+.ai-result { margin-top: 22px; padding: 18px; background: #f8fafc; border-radius: 8px; min-height: 70px; }
+.ai-result h2 { color: #1e293b; margin-bottom: 12px; }
+.ai-result h3 { margin: 18px 0 8px; color: #334155; }
+.ai-result li { margin: 8px 0 8px 22px; color: #475569; }
+.ai-metrics { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; margin-top: 15px; }
+.ai-metrics div { padding: 14px; background: white; border: 1px solid #e2e8f0; border-radius: 8px; }
+.ai-metrics span, .ai-metrics strong { display: block; }
+.ai-metrics span { color: #64748b; font-size: 13px; margin-bottom: 7px; }
+.ai-metrics strong { color: #2563eb; font-size: 18px; }
+.ai-note { margin-top: 14px; color: #64748b; font-size: 13px; }
+.ai-warning { color: #dc2626; }
